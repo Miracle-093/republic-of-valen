@@ -124,8 +124,17 @@ export function StrategicMap() {
               return (
                 <g
                   key={rid}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`${r.name}: ${val}%`}
                   onClick={() => setSelectedId(rid)}
-                  className="cursor-pointer transition-opacity hover:opacity-95"
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      setSelectedId(rid);
+                    }
+                  }}
+                  className="cursor-pointer transition-opacity hover:opacity-95 focus:outline-none"
                 >
                   <path
                     d={shape.path}
@@ -153,6 +162,20 @@ export function StrategicMap() {
               );
             })}
           </svg>
+          <div className="flex flex-wrap items-center justify-center gap-4 mt-2 pt-2 border-t border-white/8 font-mono-tech text-[10px] text-slate-400">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500/45 border border-emerald-400/50" />
+              {layer === 'unrest' ? 'Calm (<30%)' : 'Strong (60%+)'}
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-sm bg-amber-500/40 border border-amber-400/50" />
+              {layer === 'unrest' ? 'Tense (30–49%)' : 'Contested (45–59%)'}
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-sm bg-rose-500/45 border border-rose-400/50" />
+              {layer === 'unrest' ? 'Critical (50%+)' : 'Critical (<45%)'}
+            </span>
+          </div>
         </div>
 
         <div className="lg:col-span-5 surface-panel rounded-2xl p-5 flex flex-col justify-between gap-4">

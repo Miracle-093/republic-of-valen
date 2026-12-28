@@ -21,9 +21,16 @@ export function EncryptedChat() {
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 mt-4">
           {Object.values(relationships).map((rel) => (
             <div key={rel.id} className="rounded-xl bg-slate-900/80 border border-white/8 p-2.5">
-              <div className="text-xs font-medium text-slate-100 truncate">{rel.name}</div>
-              <div className="font-mono-tech text-[10px] text-slate-400 mt-1">
-                Loyalty {rel.loyalty} · Trust {rel.trust}
+              <div className="text-xs font-medium text-slate-100 truncate mb-1.5">{rel.name}</div>
+              <div className="space-y-0.5 font-mono-tech text-[10px]">
+                <div className="flex justify-between text-slate-400">
+                  <span>Loyalty</span>
+                  <span className="text-slate-200">{rel.loyalty}</span>
+                </div>
+                <div className="flex justify-between text-slate-400">
+                  <span>Trust</span>
+                  <span className="text-emerald-300">{rel.trust}</span>
+                </div>
               </div>
             </div>
           ))}

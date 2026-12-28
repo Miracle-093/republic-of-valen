@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { BookOpen, Map, Radio, MessageSquareLock, Landmark, Shield, ArrowRight } from 'lucide-react';
 import { useGameStore } from './store/gameStore';
 import { TopHud } from './components/TopHud';
@@ -15,10 +16,16 @@ export function App() {
     startNewGame,
     activeTab,
     setActiveTab,
+    currentNodeId,
     cabinetMode,
+    ending,
     unreadPulse,
     unreadComms,
   } = useGameStore();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [currentNodeId, cabinetMode, activeTab, ending, started]);
 
   if (!started) {
     return (
@@ -94,7 +101,7 @@ export function App() {
 
       <div className="flex-1 max-w-6xl w-full mx-auto px-4 pt-5 pb-24 md:pb-10 md:flex md:gap-6">
         {/* Desktop Navigation Rail */}
-        <aside className="hidden md:flex md:flex-col w-48 shrink-0 gap-1.5">
+        <aside className="hidden md:flex md:flex-col md:sticky md:top-28 md:self-start w-48 shrink-0 gap-1.5">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;
