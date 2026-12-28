@@ -158,7 +158,127 @@ For the first time all day, there is no encrypted slate buzzing, no camera flash
 
 ---
 
-## Upcoming Act I Scenes (Next in Queue)
-- **Scene 4: First Full Cabinet Session** — The Blackout Winter crisis & the Eastern Meridian vs. Atlantic Accord 6G/Grid proposal (featuring your newly appointed Ministers of Finance, Minerals & Energy, ICT, and Foreign Affairs).
-- **Scene 5: The Global Stage** — Foreign Affairs & Nadia pitch bidding to host the **Global Tech Summit** (Year 3) and the **World Cup** (Year 4)—massive prestige vs. Finance/Public Service cost.
-- **Scene 6: Northwatch Alert** — Your Minister of War briefs you on Korrath’s border drone incursion.
+---
+
+## ACT I, SCENE 4 — *The Grid and the Cloud* (First Full Cabinet Session)
+
+**Setting:** The Cabinet Chamber, **The Pinnacle**. Day 18 of your presidency. A long walnut table surrounded by glass walls displaying live regional telemetry across Valen’s five provinces.
+**Cast:** **Arthur Kestrel**, **Clara Mbeki**, **Nadia Lind**, and your newly appointed Ministers of **Minerals & Energy**, **Finance**, **ICT**, and **Foreign Affairs**.
+
+**Narrator:**
+Eight leather chairs—filled for the first time with names you chose. Outside, Ironcoast is entering its fourth straight night of rolling power cuts. On the table sit two thick proposals stamped with foreign diplomatic seals.
+
+**Minister of Minerals & Energy** *(Farah Al-Mansoor or Bram Lindqvist)*:
+*(Tapping the Ironcoast outage map.)*
+"Mr. President, the emergency reserves are gone. Without $1.4 billion in turbine replacements and high-voltage interconnectors before winter peaks, Ironcoast’s export terminals will lose forty percent of their output."
+
+**Minister of ICT** *(Dr. Priya Nair, Devon Park, or Marcus Hale)*:
+"And it isn’t just electricity, sir. Valen’s telecom backbone is still running on patchwork 4G towers and foreign cloud servers. Whoever funds our grid right now is also bidding to build our national **6G and sovereign AI data network**."
+
+**Minister of Foreign Affairs** *(Amb. Evelyn Cross or Dr. Kenji Takahashi)*:
+"Both blocs have put offers on the table:
+- **The Eastern Meridian** will finance the entire grid overhaul *and* lay 6G fiber within eighteen months—low interest, zero political conditions. In exchange, they want a 25-year logistics lease at Ironcoast Port and exclusive hardware supply for our telecom core.
+- **The Atlantic Accord** offers a joint stabilization credit line and Western cloud standards—but they demand subsidy cuts in Sunvale Plains, privatization of two state utilities, and a formal ban on Eastern Meridian telecom gear."
+
+**Minister of Finance** *(Prof. Amara Diallo or Victor Morales)*:
+"And if we try to fund both ourselves through domestic bonds and lithium royalties, Treasury will bleed for two years—though we keep full ownership."
+
+**Arthur Kestrel:**
+*(Leaning back, eyes on you.)*
+"Every minister at this table just told you what their textbook says. Now you decide what kind of country Valen is going to be."
+
+**Choices:**
+1. **Accept the Eastern Meridian Grid & 6G Package.**
+   - *Fastest end to blackouts and rapid 6G rollout, but triggers Atlantic Accord suspicion and long-term cyber/port leverage.*
+   - `Economy +8`, `Treasury +2`, `Tech Sovereignty -6`, `Foreign Standing (East +15 / West -12)`, `flag: deal_eastern_grid_6g`
+2. **Sign the Atlantic Accord Stabilization & Tech Compact.**
+   - *Boosts democratic credibility, bond markets, and Western summit support, but subsidy cuts anger Sunvale Plains and Ironcoast unions.*
+   - `Democracy +6`, `Economy +5`, `Foreign Standing (West +15 / East -10)`, `Reality -4` *(short-term austerity shock)*, `flag: deal_atlantic_compact`
+3. **Reject Both Blocs — Launch "Project Sovereign Valen" (Domestic Grid + National Cloud).**
+   - *Expensive and slower, testing your Treasury and patience, but preserves full independence and lithium/data sovereignty.*
+   - `Tech Sovereignty +12`, `Democracy +5`, `Treasury -2`, `Narrative +4`, `flag: deal_sovereign_build`
+4. **[Requires `bg_tech` or `bg_diplomat`] Split the Deal: Western Core Security, Eastern Grid Hardware.**
+   - *A razor-thin tightrope—neither superpower gets everything, and both will test you later.*
+   - `Tech Sovereignty +6`, `Economy +6`, `Foreign Standing +6`, `Treasury -1`, `flag: deal_split_hedge`
+
+**Nadia Lind:**
+*(Typing rapidly on her slate as the ministers murmur.)*
+"Whichever line we take, opposition accounts on *Pulse* are already calling it either a 'sellout' or 'reckless.' Clara, clear my 4:00 PM—I need to brief the press pool before the markets open in the morning."
+
+---
+
+## ACT I, SCENE 5 — *The World Watching* (The International Events Bid)
+
+**Setting:** The Sun Terrace Briefing Room, **The Pinnacle**, followed by a televised press appearance on the Marble Steps. Day 52.
+**Cast:** **Nadia Lind**, **Clara Mbeki**, **Minister of Foreign Affairs**, **Minister of Finance**, **Minister of Public Service**.
+
+**Nadia Lind:**
+*(Projecting architectural renderings of a gleaming stadium and waterfront convention center in Aurelia Metro.)*
+"Right now, when the world hears *Republic of Valen*, they think of blackouts and inflation. We have a once-in-a-decade window to rewrite that story permanently."
+
+**Minister of Foreign Affairs:**
+"Two international bids close this quarter:
+1. **The Global Tech & Climate Summit (Year 3)** — Thirty heads of state, every major AI and energy CEO, hosted right here in Aurelia Metro.
+2. **The Global Cup / World Cup Co-Hosting Bid (Year 4)** — Three billion viewers, massive tourism, and permanent rail and stadium upgrades for Aurelia and Ironcoast."
+
+**Minister of Finance:**
+*(Frowning.)*
+"Mr. President, hosting a World Cup is not a press release—it is a multi-billion-dollar infrastructure obligation. If we bid for both while stabilizing the grid, Public Service and Education will feel the squeeze."
+
+**Minister of Public Service** *(Lina Reyes or Samuel Osei)*:
+"Civil service unions are already asking why the palace has money for glass stadiums when clinics in Sunvale Plains need generators. On the other hand, construction jobs in Ironcoast would cut unemployment overnight."
+
+**Clara Mbeki:**
+*(Quietly setting the bid authorization folders before you.)*
+"The press pool is waiting on the Marble Steps in ten minutes, sir. Miriam also confirmed she’ll stand beside you if we make the formal announcement today—the international committee loves seeing unity at the top."
+
+**Choices:**
+1. **Go All In — Bid for BOTH the Year 3 Global Tech Summit and the Year 4 World Cup.**
+   - *Bold, electrifying on Pulse, massive global prestige—huge Treasury and deadline pressure across Years 2–4.*
+   - `Narrative +12`, `Foreign Standing +10`, `Treasury -2`, `Nadia Loyalty +6`, `flag: bid_world_cup`, `flag: bid_tech_summit`
+2. **Bid for the Year 3 Global Tech & Climate Summit only.**
+   - *Focused, fiscally disciplined, spotlights Valen’s ICT and lithium ambitions without breaking the budget.*
+   - `Tech Sovereignty +6`, `Foreign Standing +6`, `Economy +3`, `Treasury -1`, `flag: bid_tech_summit`
+3. **Decline Both Bids — Put Every Cent into Domestic Schools, Clinics, and the Grid.**
+   - *Wins quiet respect from Finance and Sunvale voters, but disappoints Nadia and leaves Valen off the global stage.*
+   - `Reality +8`, `Treasury +1`, `Narrative -6`, `Foreign Standing -5`, `Nadia Loyalty -4`, `flag: bid_declined`
+
+*(Cut to the Marble Steps: Camera shutters roar. **Miriam** stands beside you in a navy coat; **Nadia** cues the teleprompter from just off-camera while **Clara** manages the diplomatic attachés. On **The Pulse**, `#Valen2030` and `#PinnacleAmbition` erupt across the nation.)*
+
+---
+
+## ACT I, SCENE 6 — *Shadows Over Northwatch* (Act I Finale — Day 94)
+
+**Setting:** The Underground Situation Room beneath **The Pinnacle**. 10:15 PM. Red vector lines trace the northern border on the strategic map.
+**Cast:** **Minister of War**, **Minister of Interior**, **Arthur Kestrel**, **Clara Mbeki**.
+
+**Narrator:**
+Just six days shy of your First Hundred Days, the air-raid telemetry in **Northwatch** lights up amber.
+
+**Minister of War** *(Gen. Roland Vance or Hon. Sofia Mendes)*:
+"At 21:40 local time, three long-range reconnaissance drones belonging to the **Republic of Korrath** crossed twelve kilometers into Valen airspace over Northwatch—directly above our northern radar array and lithium rail spur. They ignored two radio warnings before banking back across the border."
+
+**Minister of Interior** *(Dir. Henrik Sato or Col. Dragan Varga)*:
+"At the exact same hour, anonymous accounts on *Pulse* began flooding Highland Reach with fabricated rumors that the army is preparing to seize regional mining towns. This wasn't an accident—it’s a probe."
+
+**Arthur Kestrel:**
+"Korrath is testing the new President before Parliament votes on your Year 1 budget. Blink, and they’ll push twice as hard next year. Overreact, and you spook investors and the international summit committee."
+
+**Choices:**
+1. **Authorize Shoot-Down Rules of Engagement & Reinforce Northwatch Garrisons.**
+   - *Sends an unmistakable message of strength; pleases the military and nationalist voters, escalates border tension with Korrath.*
+   - `Narrative +5`, `Foreign Standing -3`, `Treasury -1`, `flag: northwatch_hardline`
+2. **Issue a Formal Diplomatic Demarche & Deploy Electronic Cyber-Jamming Only.**
+   - *Measured, modern deterrence; avoids bloodshed while signaling technical capability.*
+   - `Tech Sovereignty +4`, `Foreign Standing +5`, `Democracy +3`, `flag: northwatch_measured`
+3. **Keep the Incursion Classified & Open a Quiet Backchannel to Korrath.**
+   - *Calms markets and protects the World Cup/Summit bid—but if leaked later, Opposition Leader Brenner will call it cowardice.*
+   - `Economy +3`, `Reality +2`, `Narrative -2`, `flag: northwatch_covert`
+
+**Clara Mbeki:**
+*(Closing the situation binder after the ministers file out. Just you, Arthur, and Clara remain in the quiet hum of the war room.)*
+"Day Ninety-Four, Mr. President. Your approval is holding, the Cabinet is seated, and you haven't slept more than five hours since January. **Echelon** is waiting at the South Tunnel whenever you're ready to go up to the Residence."
+
+**Narrator:**
+*End of Act I — Year 1 Complete. The First 100 Days are behind you. Your Inner Circle has been forged in fire—professional, loyal, and tireless. Ahead lies Year 2, when the cracks begin to show.*
+
