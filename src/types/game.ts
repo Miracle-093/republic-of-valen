@@ -16,7 +16,9 @@ export type MinistryId =
   | 'education'
   | 'public_service';
 
-export type InnerCircleId = 'arthur' | 'clara' | 'nadia' | 'miriam';
+export type InnerCircleId = 'arthur' | 'clara' | 'nadia' | 'miriam' | 'mateo';
+
+export type OligarchId = 'thorne' | 'korhonen' | 'al_rashid';
 
 export type RegionId =
   | 'aurelia_metro'
@@ -25,15 +27,17 @@ export type RegionId =
   | 'sunvale_plains'
   | 'northwatch';
 
+export type ActiveTab = 'story' | 'map' | 'pulse' | 'comms' | 'ledger';
+
 export interface NationalMetrics {
-  reality: number; // 0-100: Material stability (grid, jobs, safety)
-  narrative: number; // 0-100: Media & Pulse perception
-  democracy: number; // 0-100: Institutional & constitutional health
-  economy: number; // 0-100: Growth, inflation control, markets
-  techSovereignty: number; // 0-100: ICT, 6G, AI & cyber resilience
-  foreignStanding: number; // 0-100: Diplomatic clout & global event readiness
-  parliamentSupport: number; // 0-100: Seats / coalition support
-  treasury: number; // Fiscal capital points
+  reality: number; // 0-100: Service Delivery & Material Stability
+  narrative: number; // 0-100: Media & Pulse Perception
+  democracy: number; // 0-100: Institutional & Constitutional Health
+  economy: number; // 0-100: Growth, Inflation Control & Markets
+  techSovereignty: number; // 0-100: ICT, 6G, AI & Cyber Resilience
+  foreignStanding: number; // 0-100: Diplomatic Clout & Global Prestige
+  parliamentSupport: number; // 0-100: Seats / Coalition Strength
+  treasury: number; // Fiscal Capital (typically 0-12)
 }
 
 export interface CharacterRelationship {
@@ -46,38 +50,95 @@ export interface CharacterRelationship {
   leakRisk: number; // 0-100
 }
 
+export interface OligarchState {
+  id: OligarchId;
+  name: string;
+  company: string;
+  sector: string;
+  influence: number; // 0-100
+  relationship: number; // -100 to +100
+  status: string;
+}
+
+export interface RegionState {
+  id: RegionId;
+  name: string;
+  subtitle: string;
+  population: string;
+  voterSupport: number; // 0-100
+  gridHealth: number; // 0-100
+  unrest: number; // 0-100
+  crisisTitle?: string;
+  crisisDetail?: string;
+}
+
 export interface MinisterCandidate {
   id: string;
   ministry: MinistryId;
+  ministryLabel: string;
   name: string;
   archetype: string;
   summary: string;
   effects: Partial<NationalMetrics>;
+  oligarchDeltas?: Partial<Record<OligarchId, { influence?: number; relationship?: number }>>;
   flags?: string[];
 }
 
 export interface DialogueLine {
-  speakerId: InnerCircleId | 'narrator' | 'minister' | 'opposition';
+  speakerId:
+    | InnerCircleId
+    | 'narrator'
+    | 'minister'
+    | 'opposition'
+    | 'oligarch'
+    | 'foreign'
+    | 'judiciary'
+    | 'parliament';
   speakerName: string;
   speakerRole?: string;
-  text: string;
   stageDirection?: string;
+  text: string;
+  requiredFlags?: string[];
+  forbiddenFlags?: string[];
+}
+
+export interface RegionDelta {
+  voterSupport?: number;
+  gridHealth?: number;
+  unrest?: number;
+  crisisTitle?: string;
+  crisisDetail?: string;
 }
 
 export interface DialogueChoice {
   id: string;
   label: string;
   sublabel?: string;
+  tag?: string;
+  tone?: 'default' | 'dark' | 'personal' | 'diplomatic';
   requiredFlags?: string[];
+  forbiddenFlags?: string[];
   effects?: Partial<NationalMetrics>;
-  relationshipDeltas?: Partial<Record<InnerCircleId, { loyalty?: number; trust?: number; closeness?: number }>>;
+  relationshipDeltas?: Partial<
+    Record<InnerCircleId, { loyalty?: number; trust?: number; closeness?: number; leakRisk?: number }>
+  >;
+  oligarchDeltas?: Partial<Record<OligarchId, { influence?: number; relationship?: number }>>;
+  regionDeltas?: Partial<Record<RegionId, RegionDelta>>;
   setFlags?: string[];
-  nextNodeId: string;
+  setBackground?: PresidentBackground;
+  setMandate?: CampaignMandate;
+  addPulse?: Omit<PulsePost, 'id'>[];
+  addComms?: Omit<EncryptedMessage, 'id'>[];
+  ledgerSummary?: string;
+  nextNodeId: string | 'DYNAMIC_CABINET' | 'DYNAMIC_CH3_AFFAIR' | 'DYNAMIC_CH4_ENDING';
 }
 
 export interface StoryNode {
   id: string;
-  act: 0 | 1 | 2 | 3 | 4;
+  chapter: 0 | 1 | 2 | 3 | 4;
+  turn: number;
+  chapterLabel: string;
+  dateLabel: string;
   location: string;
   title: string;
   lines: DialogueLine[];
@@ -99,7 +160,26 @@ export interface EncryptedMessage {
   id: string;
   senderId: InnerCircleId;
   senderName: string;
+  senderRole: string;
   text: string;
   timestamp: string;
   isPrivateThread?: boolean;
+}
+
+export interface DecisionRecord {
+  id: string;
+  chapter: number;
+  turn: number;
+  sceneTitle: string;
+  choiceLabel: string;
+  summary: string;
+}
+
+export interface EndingSummary {
+  id: string;
+  title: string;
+  subtitle: string;
+  verdict: string;
+  epilogueParagraphs: string[];
+  tone: 'triumph' | 'pragmatic' | 'dark' | 'tragic';
 }
