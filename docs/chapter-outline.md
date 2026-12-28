@@ -84,3 +84,23 @@
 | **Award Malik Al-Rashid No-Bid Stadium Deal** *(Ch. I, Turn 2)* | Glowing TV coverage (`Narrative +8`); fast groundbreaking. | `malik_nobid_deal`: Cost overruns and safety shortcuts blow up during Ch. III Summit/World Cup inspections, handing Iris Solano a front-page scandal. |
 | **Accept Julian Thorne’s *Pulse* Deal** *(Ch. II, Turn 4)* | Deepfake wiped instantly; approval surges (`Narrative +10`). | `pulse_oligarch_pact`: Julian Thorne gains leverage over your digital communications—and threatens to leak private Encrypted Chat metadata in Ch. III if you refuse his tax/cloud demands. |
 | **Confide in Clara or Nadia** *(Ch. II, Turn 6)* | Emotional relief (`Trust +8`, `Closeness +18/+25`). | Determines **who** initiates the Ch. III turning point and how **Miriam** and the other female staffer react when the partnership cracks. |
+| **Fire & Prosecute Incompetent Official** *(Ch. III, Turn 7)* | Voter Approval surges (`Service Delivery +8`, `Democracy +5`); coalition faction angered. | `fired_incompetent_minister`: Proves accountability to voters in Year 4, *but* the disgraced official may leak Palace secrets to **Iris Solano** or **Tomasz Brenner**. |
+| **Authorize Bombing of Korrath Bases** *(Ch. III, Turn 8)* | Destroys Korrath drone/artillery threat; Northwatch & nationalist voters rally (`Narrative +10`). | `bombed_korrath_bases`: Forces a decisive military deterrence or full regional war in Ch. IV; triggers Atlantic Accord diplomatic backlash and risks World Cup security withdrawal. |
+| **Covertly Eliminate a Thorn** *(Ch. III, Turn 8)* | Threat disappears immediately (`Stability +8`, `Democracy -12`, `Secret Flag`). | `covert_elimination_ordered`: Solves the crisis *if* buried—but if **Iris Solano**, **Chief Justice Bergman**, or a rival oligarch exposes the order in Ch. IV, it triggers instant impeachment and international pariah status. |
+
+---
+
+## Core Re-Election & Executive Accountability Systems
+
+1. **Five Regional Voter Blocs (Re-Election Math in Chapter IV):**
+   - **Aurelia Metro (Urban / Youth / Tech):** Cares about ICT/digital rights, anti-corruption, universities, and global prestige.
+   - **Ironcoast (Working Class / Unions):** Cares about power grid reliability, port jobs, wages, and fair oligarch limits.
+   - **Highland Reach (Regionalists / Miners):** Cares about lithium revenue-sharing, local autonomy, and clean mining deals.
+   - **Sunvale Plains (Rural / Traditionalists):** Cares about cost of living, clinics/schools (Service Delivery), and moral/family integrity.
+   - **Northwatch (Border / Security):** Cares about military strength, deterrence against Korrath, and decisive leadership.
+2. **Service Delivery & Firing Incompetence:**
+   - Delivering real public services (power, clinics, schools, clean water, roads) directly drives voter loyalty.
+   - When a Minister or senior official fails through corruption or incompetence, the President can **Fire & Prosecute**, **Force Quiet Resignation**, or **Shield Them**—each reshaping both voter trust and insider loyalty.
+3. **Dark Executive & Security Choices (Strictly Player-Driven):**
+   - Just like *Suzerain*, players are never forced to be saints—or tyrants. When cornered by hostile rivals, saboteurs, or foreign aggressors, players may choose **cross-border bombing strikes**, **deniable covert arrests/eliminations**, or **media/algorithmic suppression**, bearing the full short-term power and long-term risk of those choices.
+
